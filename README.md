@@ -1,3 +1,20 @@
+# Template Selector (archived / end-of-life)
+
+> **This repository is an archive of the free `swishdigital/template-selector` plugin through v5.0.1.**
+>
+> It is **end-of-life**: no new releases, Craft 6 support, or feature work will land here.
+>
+> Active development continues in [`helloswish/craft-template-selector`](https://github.com/helloswish/craft-template-selector) as a free Plugin Store plugin (`helloswish/craft-template-selector`).
+
+Existing installs may keep using `swishdigital/template-selector` **5.x** indefinitely.
+
+```bash
+composer require swishdigital/template-selector:^5.0.1
+php craft plugin/install template-selector
+```
+
+---
+
 # Template Selector plugin for Craft CMS 3.x/4.x/5.x
 
 A fieldtype that allows you to select a template from a dropdown.
